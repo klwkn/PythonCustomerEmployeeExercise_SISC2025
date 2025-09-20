@@ -1,0 +1,11 @@
+Employee_ID,Name,Department,Position,Salary,Years_of_Service
+E001,John Smith,IT,Developer,45000,3
+E002,Maria Lopez,Finance,Accountant,55000,5
+E003,David Lee,HR,Manager,60000,7
+E004,Lisa Wong,IT,Data Scientist,70000,4
+E005,Paul Cruz,Marketing,Coordinator,40000,2
+E006,Anna Reyes,Finance,Analyst,50000,3
+E007,James Brown,IT,System Admin,48000,6
+E008,Karen Diaz,HR,Recruiter,42000,2
+E009,Chloe Kim,Marketing,Manager,65000,8
+E010,Mark Tan,Finance,Clerk,35000,1
