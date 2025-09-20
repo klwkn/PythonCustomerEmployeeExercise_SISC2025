@@ -1,1 +1,3 @@
-<img width="1043" height="521" alt="Expected Output - Task 1" src="https://github.com/user-attachments/assets/f18c1730-ebc7-4ccf-9d07-cd2f99c97bec" />
+<img width="672" height="797" alt="image" src="https://github.com/user-attachments/assets/2d90fdc1-d912-4071-a19b-cd1144bece43" />
+
+Property of Buenaflor, September 20, 2025
